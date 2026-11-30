@@ -1,55 +1,55 @@
 [
   {
-    "week_id": "W2026W48_beauty",
+    "week_id": "W2026W49_tutor",
     "year": 2026,
-    "week": 48,
-    "date": "2026-11-29",
+    "week": 49,
+    "date": "2026-11-30",
     "niche": {
-      "id": "beauty",
-      "name": "Бьюти сфера",
+      "id": "tutor",
+      "name": "Репетиторы",
       "keywords": [
-        "маникюр",
-        "ресницы",
-        "уход"
+        "урок",
+        "курс",
+        "домашка"
       ]
     },
     "files": {
-      "logos": "weekly/W2026W48_beauty/logo-drop-50-beauty.zip",
-      "prompts": "weekly/W2026W48_beauty/prompts-drop-100-beauty.zip",
-      "templates": "weekly/W2026W48_beauty/templates-drop-20-beauty.zip",
-      "bundle": "weekly/W2026W48_beauty/BUNDLE-W2026W48_beauty.zip"
+      "logos": "weekly/W2026W49_tutor/logo-drop-50-tutor.zip",
+      "prompts": "weekly/W2026W49_tutor/prompts-drop-100-tutor.zip",
+      "templates": "weekly/W2026W49_tutor/templates-drop-20-tutor.zip",
+      "bundle": "weekly/W2026W49_tutor/BUNDLE-W2026W49_tutor.zip"
     },
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Недельный дроп Бьюти сфера: 50 лого, 100 промтов, 20 шаблонов. Свежая ниша недели."
+    "description": "Недельный дроп Репетиторы: 50 лого, 100 промтов, 20 шаблонов. Свежая ниша недели."
   },
   {
-    "week_id": "W2026W48_trending_TREND",
+    "week_id": "W2026W49_trending_TREND",
     "year": 2026,
-    "week": 48,
-    "date": "2026-11-29",
+    "week": 49,
+    "date": "2026-11-30",
     "niche": {
       "id": "trending",
       "name": "TRENDING TREND",
       "keywords": [
-        "google antigravity acp using \"custom-agent\" consumes 4x quot",
-        "your family should have a shared two-factor authentication c",
-        "perplexity and cloudflare decision models carry china bias",
-        "borland's dos compilers, rebuilt from their own binaries",
-        "google account banned due to gemini usage"
+        "nvdriver is a clean-room, open-source rust linux kernel driv",
+        "i built an llm where gemini 4 wrote the initial weights as c",
+        "us public sector cyberdefenders can find vulnerabilities wit",
+        "roc version 0.1.0, eight years in the making",
+        "uncovering hidden tcp throttling in the linux kernel"
       ]
     },
     "files": {
-      "logos": "weekly/W2026W48_trending_TREND/logo-drop-50-trending-trend.zip",
-      "prompts": "weekly/W2026W48_trending_TREND/prompts-drop-100-trending-trend.zip",
-      "templates": "weekly/W2026W48_trending_TREND/templates-drop-20-trending.zip",
-      "designs": "weekly/W2026W48_trending_TREND/designs-drop-30-trending.zip",
-      "bundle": "weekly/W2026W48_trending_TREND/BUNDLE-W2026W48_trending_TREND.zip"
+      "logos": "weekly/W2026W49_trending_TREND/logo-drop-50-trending-trend.zip",
+      "prompts": "weekly/W2026W49_trending_TREND/prompts-drop-100-trending-trend.zip",
+      "templates": "weekly/W2026W49_trending_TREND/templates-drop-20-trending.zip",
+      "designs": "weekly/W2026W49_trending_TREND/designs-drop-30-trending.zip",
+      "bundle": "weekly/W2026W49_trending_TREND/BUNDLE-W2026W49_trending_TREND.zip"
     },
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Трендовый дроп trending: по запросам google antigravity acp using \"custom-agent\" consumes 4x quot, your family should have a shared two-factor authentication c, perplexity and cloudflare decision models carry china bias. Авто-сгенерировано по трендам 2026-11-29. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
+    "description": "Трендовый дроп trending: по запросам nvdriver is a clean-room, open-source rust linux kernel driv, i built an llm where gemini 4 wrote the initial weights as c, us public sector cyberdefenders can find vulnerabilities wit. Авто-сгенерировано по трендам 2026-11-30. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
   }
 ]

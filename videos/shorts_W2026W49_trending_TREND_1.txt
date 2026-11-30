@@ -1,0 +1,1 @@
+VIDEO FAIL Ошибка в бьюти которая стоит 24369₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
