@@ -3,7 +3,7 @@
     "week_id": "W2026W49_tutor",
     "year": 2026,
     "week": 49,
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "niche": {
       "id": "tutor",
       "name": "Репетиторы",
@@ -28,16 +28,16 @@
     "week_id": "W2026W49_trending_TREND",
     "year": 2026,
     "week": 49,
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "niche": {
       "id": "trending",
       "name": "TRENDING TREND",
       "keywords": [
-        "philip emanuel weidmann, developer of heretic, found dead in",
-        "cryptanalytic result from anthropic: paper title leaked",
-        "behringer shuts down its german development center after 37 ",
-        "nvdriver is a clean-room, open-source rust linux kernel driv",
-        "netflix turns low-fidelity media into production-grade hdr w"
+        "warren buffett has died",
+        "amazon ergo: a fast, cost-effective open-weights model",
+        "advent of code 2026",
+        "bacteria linked to inflammatory bowel disease identified wit",
+        "so you just bought a $450m leonardo da vinci painting. now w"
       ]
     },
     "files": {
@@ -50,6 +50,6 @@
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Трендовый дроп trending: по запросам philip emanuel weidmann, developer of heretic, found dead in, cryptanalytic result from anthropic: paper title leaked, behringer shuts down its german development center after 37 . Авто-сгенерировано по трендам 2026-11-30. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
+    "description": "Трендовый дроп trending: по запросам warren buffett has died, amazon ergo: a fast, cost-effective open-weights model, advent of code 2026. Авто-сгенерировано по трендам 2026-12-02. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
   }
 ]
