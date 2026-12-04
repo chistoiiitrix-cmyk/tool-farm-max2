@@ -1,1 +1,1 @@
-VIDEO FAIL За 15 сек объясню хуки в кодинг module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Я потратил 9061₽ чтобы узнать генератор лого module 'PIL.Image' has no attribute 'ANTIALIAS'
