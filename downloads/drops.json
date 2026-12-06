@@ -3,7 +3,7 @@
     "week_id": "W2026W49_tutor",
     "year": 2026,
     "week": 49,
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "niche": {
       "id": "tutor",
       "name": "Репетиторы",
@@ -28,16 +28,16 @@
     "week_id": "W2026W49_trending_TREND",
     "year": 2026,
     "week": 49,
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "niche": {
       "id": "trending",
       "name": "TRENDING TREND",
       "keywords": [
-        "openssh: \"switch default key type generated to ecdsa nistp38",
-        "cryptography changes in openssh (in openbsd -current)",
-        "google play integrity locks out alternative operating system",
-        "openemr electronic health record platform under siege",
-        "mistral vibe: the coding agent for chonky codebases"
+        "llm ui smells and how to avoid them",
+        "local models are good enough now",
+        "how hot are mitochondria?",
+        "openssh adds support for composite ml-dsa 87 / ecdsa p384",
+        "joint statement from anthropic and openai on recent advances"
       ]
     },
     "files": {
@@ -50,6 +50,6 @@
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Трендовый дроп trending: по запросам openssh: \"switch default key type generated to ecdsa nistp38, cryptography changes in openssh (in openbsd -current), google play integrity locks out alternative operating system. Авто-сгенерировано по трендам 2026-12-05. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
+    "description": "Трендовый дроп trending: по запросам llm ui smells and how to avoid them, local models are good enough now, how hot are mitochondria?. Авто-сгенерировано по трендам 2026-12-06. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
   }
 ]
