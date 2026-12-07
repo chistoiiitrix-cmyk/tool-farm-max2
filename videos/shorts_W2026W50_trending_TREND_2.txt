@@ -1,0 +1,1 @@
+VIDEO FAIL Я потратил 47499₽ чтобы узнать НДС module 'PIL.Image' has no attribute 'ANTIALIAS'
