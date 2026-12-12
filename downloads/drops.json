@@ -3,7 +3,7 @@
     "week_id": "W2026W50_cafe",
     "year": 2026,
     "week": 50,
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "niche": {
       "id": "cafe",
       "name": "Кафе и рестораны",
@@ -28,16 +28,16 @@
     "week_id": "W2026W50_trending_TREND",
     "year": 2026,
     "week": 50,
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "niche": {
       "id": "trending",
       "name": "TRENDING TREND",
       "keywords": [
         "gpt-6.3 astra",
-        "msnightmare, researcher who disclosed 14 windows zero days, ",
         "portable markdown – a pdf alternative",
-        "jank is being renamed to clojurenative",
-        "openai's gpt-6.3 astra is 1 point behind claude fable 5.2 at"
+        "cosmopolitan v5.0",
+        "show hn: i built a retro game console for my kids",
+        "detecting unreported random number generation in scientific "
       ]
     },
     "files": {
@@ -50,6 +50,6 @@
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Трендовый дроп trending: по запросам gpt-6.3 astra, msnightmare, researcher who disclosed 14 windows zero days, , portable markdown – a pdf alternative. Авто-сгенерировано по трендам 2026-12-11. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
+    "description": "Трендовый дроп trending: по запросам gpt-6.3 astra, portable markdown – a pdf alternative, cosmopolitan v5.0. Авто-сгенерировано по трендам 2026-12-12. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
   }
 ]

@@ -1,1 +1,1 @@
-VIDEO FAIL счетчик слов убивает твой репетитор — вот как фиксить module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Я потратил 2099₽ чтобы узнать сторис module 'PIL.Image' has no attribute 'ANTIALIAS'
