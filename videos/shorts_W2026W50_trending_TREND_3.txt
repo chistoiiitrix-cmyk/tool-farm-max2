@@ -1,1 +1,1 @@
-VIDEO FAIL Ошибка в WB которая стоит 33278₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL НДС убивает твой авто — вот как фиксить module 'PIL.Image' has no attribute 'ANTIALIAS'

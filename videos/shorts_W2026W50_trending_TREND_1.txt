@@ -1,1 +1,1 @@
-VIDEO FAIL Ошибка в бьюти которая стоит 52301₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL проверка ИНН убивает твой репетитор — вот как фиксить module 'PIL.Image' has no attribute 'ANTIALIAS'
