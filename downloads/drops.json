@@ -1,55 +1,55 @@
 [
   {
-    "week_id": "W2026W50_cafe",
+    "week_id": "W2026W51_wb",
     "year": 2026,
-    "week": 50,
-    "date": "2026-12-13",
+    "week": 51,
+    "date": "2026-12-14",
     "niche": {
-      "id": "cafe",
-      "name": "Кафе и рестораны",
+      "id": "wb",
+      "name": "WB/Ozon продавцы",
       "keywords": [
-        "меню",
-        "бронь",
-        "кофе"
+        "карточка товара",
+        "описание",
+        "SEO"
       ]
     },
     "files": {
-      "logos": "weekly/W2026W50_cafe/logo-drop-50-cafe.zip",
-      "prompts": "weekly/W2026W50_cafe/prompts-drop-100-cafe.zip",
-      "templates": "weekly/W2026W50_cafe/templates-drop-20-cafe.zip",
-      "bundle": "weekly/W2026W50_cafe/BUNDLE-W2026W50_cafe.zip"
+      "logos": "weekly/W2026W51_wb/logo-drop-50-wb.zip",
+      "prompts": "weekly/W2026W51_wb/prompts-drop-100-wb.zip",
+      "templates": "weekly/W2026W51_wb/templates-drop-20-wb.zip",
+      "bundle": "weekly/W2026W51_wb/BUNDLE-W2026W51_wb.zip"
     },
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Недельный дроп Кафе и рестораны: 50 лого, 100 промтов, 20 шаблонов. Свежая ниша недели."
+    "description": "Недельный дроп WB/Ozon продавцы: 50 лого, 100 промтов, 20 шаблонов. Свежая ниша недели."
   },
   {
-    "week_id": "W2026W50_trending_TREND",
+    "week_id": "W2026W51_trending_TREND",
     "year": 2026,
-    "week": 50,
-    "date": "2026-12-13",
+    "week": 51,
+    "date": "2026-12-14",
     "niche": {
       "id": "trending",
       "name": "TRENDING TREND",
       "keywords": [
-        "linux for m4 macs with vulkan 1.4; m5 launch imminent; gravi",
-        "ask hn: what are you working on? (december 2026)",
-        "native macos on oneplus pad 2 pro",
-        "ancient dna shows no sign of modern dog breeds until the mid",
-        "the søphia android app can spot undercover cop cars using wi"
+        "skydive",
+        "deepseek-v4.1-flash-1214",
+        "technical review at oxide",
+        "macbooks can feel what you type: read keystrokes from the bu",
+        "unauthorized access to the information system of france's mi"
       ]
     },
     "files": {
-      "logos": "weekly/W2026W50_trending_TREND/logo-drop-50-trending-trend.zip",
-      "prompts": "weekly/W2026W50_trending_TREND/prompts-drop-100-trending-trend.zip",
-      "templates": "weekly/W2026W50_trending_TREND/templates-drop-20-trending.zip",
-      "designs": "weekly/W2026W50_trending_TREND/designs-drop-30-trending.zip",
-      "bundle": "weekly/W2026W50_trending_TREND/BUNDLE-W2026W50_trending_TREND.zip"
+      "logos": "weekly/W2026W51_trending_TREND/logo-drop-50-trending-trend.zip",
+      "prompts": "weekly/W2026W51_trending_TREND/prompts-drop-100-trending-trend.zip",
+      "templates": "weekly/W2026W51_trending_TREND/templates-drop-20-trending.zip",
+      "designs": "weekly/W2026W51_trending_TREND/designs-drop-30-trending.zip",
+      "bundle": "weekly/W2026W51_trending_TREND/BUNDLE-W2026W51_trending_TREND.zip"
     },
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Трендовый дроп trending: по запросам linux for m4 macs with vulkan 1.4; m5 launch imminent; gravi, ask hn: what are you working on? (december 2026), native macos on oneplus pad 2 pro. Авто-сгенерировано по трендам 2026-12-13. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
+    "description": "Трендовый дроп trending: по запросам skydive, deepseek-v4.1-flash-1214, technical review at oxide. Авто-сгенерировано по трендам 2026-12-14. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
   }
 ]
