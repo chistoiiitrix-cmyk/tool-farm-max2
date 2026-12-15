@@ -3,7 +3,7 @@
     "week_id": "W2026W51_wb",
     "year": 2026,
     "week": 51,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "niche": {
       "id": "wb",
       "name": "WB/Ozon продавцы",
@@ -28,16 +28,16 @@
     "week_id": "W2026W51_trending_TREND",
     "year": 2026,
     "week": 51,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "niche": {
       "id": "trending",
       "name": "TRENDING TREND",
       "keywords": [
         "skydive",
         "deepseek-v4.1-flash-1214",
+        "unauthorized access to the information system of france's mi",
         "technical review at oxide",
-        "macbooks can feel what you type: read keystrokes from the bu",
-        "unauthorized access to the information system of france's mi"
+        "macbooks can feel what you type: read keystrokes from the bu"
       ]
     },
     "files": {
@@ -50,6 +50,6 @@
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Трендовый дроп trending: по запросам skydive, deepseek-v4.1-flash-1214, technical review at oxide. Авто-сгенерировано по трендам 2026-12-14. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
+    "description": "Трендовый дроп trending: по запросам skydive, deepseek-v4.1-flash-1214, unauthorized access to the information system of france's mi. Авто-сгенерировано по трендам 2026-12-15. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
   }
 ]

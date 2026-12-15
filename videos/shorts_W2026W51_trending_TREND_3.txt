@@ -1,1 +1,1 @@
-VIDEO FAIL За 15 сек объясню удаление дублей в авто module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL сторис убивает твой крипто — вот как фиксить module 'PIL.Image' has no attribute 'ANTIALIAS'

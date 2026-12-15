@@ -1,1 +1,1 @@
-VIDEO FAIL Ошибка в репетитор которая стоит 18962₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Ошибка в бьюти которая стоит 9447₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
