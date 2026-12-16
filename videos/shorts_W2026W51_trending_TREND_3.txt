@@ -1,1 +1,1 @@
-VIDEO FAIL Ошибка в фитнес которая стоит 38820₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Я потратил 3164₽ чтобы узнать проверка ИНН module 'PIL.Image' has no attribute 'ANTIALIAS'
