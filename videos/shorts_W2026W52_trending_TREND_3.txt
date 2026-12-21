@@ -1,1 +1,1 @@
-VIDEO FAIL Я потратил 67626₽ чтобы узнать рилс module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Ошибка в WB которая стоит 60810₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
