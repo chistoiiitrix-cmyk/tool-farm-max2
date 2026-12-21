@@ -1,1 +1,1 @@
-VIDEO FAIL Ошибка в фитнес которая стоит 90077₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Ошибка в репетитор которая стоит 84586₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
