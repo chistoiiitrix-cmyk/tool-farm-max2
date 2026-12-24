@@ -3,7 +3,7 @@
     "week_id": "W2026W52_crypto",
     "year": 2026,
     "week": 52,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "niche": {
       "id": "crypto",
       "name": "Крипто боты и каналы",
@@ -28,16 +28,16 @@
     "week_id": "W2026W52_trending_TREND",
     "year": 2026,
     "week": 52,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "niche": {
       "id": "trending",
       "name": "TRENDING TREND",
       "keywords": [
-        "undocumented hacker news features",
-        "show hn: inferrax – rust and metal 4.1 llm engine running 95",
-        "tell hn: claude is stopping my everything",
-        "is technological stagnation behind construction's poor produ",
-        "glm-5.4 weights released"
+        "judge bans meta glasses effective immediately in the netherl",
+        "meta glasses banned in the netherlands",
+        "jensen huang says nvidia will now be a frontier ai model com",
+        "neutrino-2: frontier 26b reasoning in 4.8 gb",
+        "show hn: i rebuilt 5.3 km of the berlin wall in 3d, with its"
       ]
     },
     "files": {
@@ -50,6 +50,6 @@
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Трендовый дроп trending: по запросам undocumented hacker news features, show hn: inferrax – rust and metal 4.1 llm engine running 95, tell hn: claude is stopping my everything. Авто-сгенерировано по трендам 2026-12-23. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
+    "description": "Трендовый дроп trending: по запросам judge bans meta glasses effective immediately in the netherl, meta glasses banned in the netherlands, jensen huang says nvidia will now be a frontier ai model com. Авто-сгенерировано по трендам 2026-12-24. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
   }
 ]
