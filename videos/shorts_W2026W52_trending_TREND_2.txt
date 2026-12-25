@@ -1,1 +1,1 @@
-VIDEO FAIL За 15 сек объясню рилс в WB module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Я потратил 45718₽ чтобы узнать удаление дублей module 'PIL.Image' has no attribute 'ANTIALIAS'
