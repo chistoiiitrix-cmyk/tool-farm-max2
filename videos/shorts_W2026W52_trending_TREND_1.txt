@@ -1,1 +1,1 @@
-VIDEO FAIL За 15 сек объясню рилс в стройка module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Я потратил 48783₽ чтобы узнать удаление дублей module 'PIL.Image' has no attribute 'ANTIALIAS'
