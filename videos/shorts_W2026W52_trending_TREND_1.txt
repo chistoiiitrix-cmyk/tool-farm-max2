@@ -1,1 +1,1 @@
-VIDEO FAIL Я потратил 16942₽ чтобы узнать НДС module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL удаление дублей убивает твой контент — вот как фиксить module 'PIL.Image' has no attribute 'ANTIALIAS'
