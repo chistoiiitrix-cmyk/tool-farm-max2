@@ -1,0 +1,1 @@
+VIDEO FAIL удаление дублей убивает твой бьюти — вот как фиксить module 'PIL.Image' has no attribute 'ANTIALIAS'
