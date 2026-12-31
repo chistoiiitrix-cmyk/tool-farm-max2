@@ -3,7 +3,7 @@
     "week_id": "W2026W53_barber",
     "year": 2026,
     "week": 53,
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "niche": {
       "id": "barber",
       "name": "Барбершопы и салоны",
@@ -28,16 +28,16 @@
     "week_id": "W2026W53_trending_TREND",
     "year": 2026,
     "week": 53,
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "niche": {
       "id": "trending",
       "name": "TRENDING TREND",
       "keywords": [
-        "ask hn: is requiring full disk access for a coding test norm",
-        "show hn: websites that closed for the holidays for security ",
-        "fingerprinting the terminally online: lies, damned lies, and",
-        "debunking the cats vs. snakes response time myth",
-        "a 26-year-old glibc bug that gives you root without a passwo"
+        "claude sift beacon evidence",
+        "tell hn: happy new year",
+        "performance prompts",
+        "chromium, the open-source web browser google chrome is built",
+        "artex attacks and how to stop them"
       ]
     },
     "files": {
@@ -50,6 +50,6 @@
     "price_stars": 79,
     "price_stars_bundle": 149,
     "free_for_subscribers": true,
-    "description": "Трендовый дроп trending: по запросам ask hn: is requiring full disk access for a coding test norm, show hn: websites that closed for the holidays for security , fingerprinting the terminally online: lies, damned lies, and. Авто-сгенерировано по трендам 2026-12-30. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
+    "description": "Трендовый дроп trending: по запросам claude sift beacon evidence, tell hn: happy new year, performance prompts. Авто-сгенерировано по трендам 2026-12-31. 50 лого + 100 промтов + 20 шаблонов + 30 дизайнов (сторис+посты)."
   }
 ]
