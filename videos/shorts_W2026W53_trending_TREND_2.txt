@@ -1,1 +1,1 @@
-VIDEO FAIL За 15 сек объясню НДС в WB module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL Ошибка в фитнес которая стоит 16795₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
