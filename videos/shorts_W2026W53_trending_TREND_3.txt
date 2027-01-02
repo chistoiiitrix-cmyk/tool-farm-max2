@@ -1,1 +1,1 @@
-VIDEO FAIL Ошибка в барбер которая стоит 43572₽ module 'PIL.Image' has no attribute 'ANTIALIAS'
+VIDEO FAIL хуки убивает твой крипто — вот как фиксить module 'PIL.Image' has no attribute 'ANTIALIAS'
